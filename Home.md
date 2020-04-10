@@ -2,9 +2,9 @@
 
 计算资源:
  - [[并行]]: How to use the College of Agricultural and Environmental Sciences computing cluster.
- - [[Git Best Practices]]: Resources and Tips on how to use Git.
- - [[Code Styleguides]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
- - Local lab server: ssh to 169.237.206.55, login id = rilab, ask for password.
+ - [[pang节点]]: Resources and Tips on how to use Git.
+ - [[3008服务器]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
+ - [[GPU服务器]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
  
 玉米相关信息:
  - [[Maize Genome Resources]]: An index of maize genome resources.
@@ -13,18 +13,13 @@
 
 实验室数据:
  - [GFF (v3) and GTF (v2) for maize genome](http://figshare.com/articles/GTF_GFF_for_maize/895629)
+ - [Mo17 reference](http://)
 
-## Lailab wiki添加与修改
+## Lailab wiki 的添加与修改
 
-There are two ways to contribute to this lab wiki: 
+两种添加和修改Lailab wiki 的方式：
 
-1. By editing online using Github's wiki editor.
-2. Cloning and working with the Markdown files locally.
+1. 直接在GitHub [LAILAB-CAU/lab-docs](https://github.com/xinbeibei/lab-docs/wiki)线上编辑器修改
+2. 把Lailab wiki clone 到本地修改.md 文件, commit 修改后, push 这些修改。如果push没有权限,可联系管理员。
 
-To clone this lab wiki, use:
-
-    $ git clone git@github.com:RILAB/lab-docs.wiki.git lab-wiki
-
-Then, edit each file in your text editor, commit the changes, and push
-them. If you're denied access to push, let Vince know. For more
-information, see [[Contributing to the Lab Wiki]].
+    $ git clone git@github.com/xinbeibei/lab-docs.git lab-wiki
