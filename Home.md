@@ -1,7 +1,7 @@
 ## 目录
 
 计算资源:
- - [[Using Farm]]: How to use the College of Agricultural and Environmental Sciences computing cluster.
+ - [[并行]]: How to use the College of Agricultural and Environmental Sciences computing cluster.
  - [[Git Best Practices]]: Resources and Tips on how to use Git.
  - [[Code Styleguides]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
  - Local lab server: ssh to 169.237.206.55, login id = rilab, ask for password.
