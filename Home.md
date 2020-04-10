@@ -3,7 +3,7 @@
 计算资源:
  - [[并行]]: How to use the College of Agricultural and Environmental Sciences computing cluster.
  - [[pang节点]]: Resources and Tips on how to use Git.
- - [[3008服务器]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
+ - [[3008服务器]]: 
  - [[GPU服务器]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
  
 玉米相关信息:
